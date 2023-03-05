@@ -1,1 +1,3 @@
-Welcome to the fupcompleteness wiki!
+#An elaborate guide to use the package 
+
+
