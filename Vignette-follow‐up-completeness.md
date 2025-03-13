@@ -120,8 +120,4 @@ Wu Y, Takkenberg JJ, et al. Measuring follow-up completeness. Ann Thorac Surg. 2
 
 von Allmen RS, Weiss S, et al. Completeness of Follow-Up Determines Validity of Study Findings: Results of a Prospective Repeated Measures Cohort Study. PLoS One. 2015 Oct 15;10(10):e0140817. doi: 10.1371/journal.pone.0140817. PMID: 26469346; PMCID: PMC4607456.[↩︎]
 
-Xue X, Agalliu I, et al. New methods for estimating follow-up rates in cohort studies. BMC Med Res Methodol 17, 155 (2017). https://doi.org/10.1186/s12874-017-0436-z[↩︎]
-
-Xue X, Agalliu I, et al. New methods for estimating follow-up rates in cohort studies. BMC Med Res Methodol 17, 155 (2017). https://doi.org/10.1186/s12874-017-0436-z[↩︎]
-
 
